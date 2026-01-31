@@ -1,0 +1,7 @@
+{
+  "name": "Tooklit For Shia",
+  "description": "A comprehensive Shia companion app providing Quran, Duas, Amaal, and spiritual guidance. Dedicated to the legacy of Syed Muhammad Tahir.\n",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
